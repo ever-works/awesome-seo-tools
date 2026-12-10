@@ -7,10 +7,10 @@ A curated directory of SEO software: all-in-one suites, rank trackers, keyword r
 - [AI Search Visibility (39)](#ai-search-visibility)
 - [All-in-One SEO Suites (33)](#all-in-one-seo-suites)
 - [Backlinks & Link Building (29)](#backlinks--link-building)
-- [Content Optimization (35)](#content-optimization)
+- [Content Optimization (36)](#content-optimization)
 - [Keyword Research (32)](#keyword-research)
 - [Local SEO (28)](#local-seo)
-- [Open-Source SEO Tools (21)](#open-source-seo-tools)
+- [Open-Source SEO Tools (22)](#open-source-seo-tools)
 - [Rank Tracking (22)](#rank-tracking)
 - [SEO Plugins & Extensions (45)](#seo-plugins--extensions)
 - [SEO Reporting & Dashboards (36)](#seo-reporting--dashboards)
@@ -156,6 +156,7 @@ A curated directory of SEO software: all-in-one suites, rank trackers, keyword r
 - [RankIQ](https://www.rankiq.com/) - SEO tool for bloggers that provides keyword lists and a content optimizer based on search data. ([Read more](/details/rankiq.md)) `Paid`
 - [Scalenut](https://www.scalenut.com/) - AI content platform that combines keyword planning, briefs, writing and optimization scoring. ([Read more](/details/scalenut.md)) `Paid` `AI-Powered`
 - [Semji](https://semji.com/) - Content platform that measures a brand's presence in Google and AI answers, then creates and publishes the content meant to raise it. ([Read more](/details/semji.md)) `Paid` `Enterprise`
+- [SensAI Free Skills](https://sensai.io/en/free-skills/) - The repository contains free Agent Skills for content editing, semantic SEO and AI search. ([Read more](/details/sensai-free-skills.md)) `Open Source`
 - [SEO.ai](https://seo.ai/) - AI agent that plans, drafts and publishes content to grow organic traffic from Google and ChatGPT. ([Read more](/details/seo-ai.md)) `Paid` `AI-Powered`
 - [SEOwriting.ai](https://seowriting.ai/) - AI article generator that writes long-form posts from a keyword and adds internal links and images. ([Read more](/details/seowriting-ai.md)) `Paid` `AI-Powered`
 - [SERPRecon](https://www.serprecon.com/) - SERP analysis tool that compares a page against top results on content and link factors. ([Read more](/details/serprecon.md)) `Paid`
@@ -248,6 +249,7 @@ A curated directory of SEO software: all-in-one suites, rank trackers, keyword r
 - [Pa11y](https://pa11y.org/) - Automated accessibility testing tools for the command line and CI, useful alongside technical SEO checks. ([Read more](/details/pa11y.md)) `Open Source`
 - [python-seo-analyzer](https://github.com/sethblack/python-seo-analyzer) - Python module that crawls a site and analyzes titles, descriptions, headings and word counts. ([Read more](/details/python-seo-analyzer.md)) `Open Source` `Python`
 - [Rankme.fast](https://github.com/SelmiAbderrahim/rankme.fast) - Self-hosted SEO platform available as an open-source project. ([Read more](/details/rankme-fast.md)) `Open Source` `Self-Hosted`
+- [SensAI GSC](https://sensai.io/gsc/) - SensAI GSC gives AI agents read-only access to Google Search Console via a local MCP server or CLI. List properties, query performance, export CSV, check submitted sitemaps and inspect indexed URLs. ([Read more](/details/sensai-gsc.md)) `Open Source` `CLI` `Search Console`
 - [SEO Panel](https://www.seopanel.org/) - Self-hosted SEO control panel offering SERP tracking, site audits and backlink tools, plus an AI visibility suite that follows how a site appears in ChatGPT, Google AI Overviews and other AI engines. ([Read more](/details/seo-panel.md)) `Open Source` `Self-Hosted`
 - [seo-audits-toolkit](https://github.com/StanGirard/seo-audits-toolkit) - Open-source toolkit for running SEO audits and content analysis, including Lighthouse reports and keyword extraction. ([Read more](/details/seo-audits-toolkit.md)) `Open Source` `Python`
 - [SEOnaut](https://seonaut.org/) - Open-source SEO auditing tool that crawls a site and reports issues such as broken links, duplicate titles and missing tags. ([Read more](/details/seonaut.md)) `Open Source` `Crawler`
