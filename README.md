@@ -14,7 +14,7 @@ A curated directory of SEO software: all-in-one suites, rank trackers, keyword r
 - [Rank Tracking (22)](#rank-tracking)
 - [SEO Plugins & Extensions (45)](#seo-plugins--extensions)
 - [SEO Reporting & Dashboards (36)](#seo-reporting--dashboards)
-- [Technical SEO & Site Audits (49)](#technical-seo--site-audits)
+- [Technical SEO & Site Audits (50)](#technical-seo--site-audits)
 
 
 ## AI Search Visibility
@@ -381,6 +381,7 @@ A curated directory of SEO software: all-in-one suites, rank trackers, keyword r
 - [ContentKing](https://www.conductor.com/platform/monitoring/) - Real-time website monitoring and auditing, now part of Conductor, that tracks changes to pages and alerts on issues. ([Read more](/details/contentking.md)) `Paid` `Monitoring`
 - [Dead Link Checker](https://www.deadlinkchecker.com/) - Online tool that scans a website for broken links and lists the pages where they appear. ([Read more](/details/dead-link-checker.md)) `Freemium`
 - [DebugBear](https://www.debugbear.com/) - Monitors Core Web Vitals and page speed over time with lab tests and real user data and sends alerts on regressions. ([Read more](/details/debugbear.md)) `Paid` `Page Speed`
+- [Digital Scholar Event Schema Generator](https://digitalscholar.in/event-schema-generator/) - Free browser form for creating copyable Schema.org Event JSON-LD from a schedule, venue, organizer and optional ticket details. ([Read more](/details/digital-scholar-event-schema-generator.md)) `Free Plan` `Schema`
 - [DYNO Mapper](https://dynomapper.com/) - Creates visual sitemaps, audits content and checks accessibility for site planning and SEO. ([Read more](/details/dyno-mapper.md)) `Paid`
 - [Google PageSpeed Insights](https://pagespeed.web.dev/) - Free Google service that tests a page's speed and Core Web Vitals with lab and field data and suggests fixes. ([Read more](/details/google-pagespeed-insights.md)) `Free Plan` `Google`
 - [Google Rich Results Test](https://search.google.com/test/rich-results) - Google tool that checks whether a page's structured data is eligible for rich results in search. ([Read more](/details/google-rich-results-test.md)) `Free Plan` `Google` `Schema`
