@@ -4,7 +4,7 @@ A curated directory of SEO software: all-in-one suites, rank trackers, keyword r
 
 ## 📑 Table of Contents
 
-- [AI Search Visibility (39)](#ai-search-visibility)
+- [AI Search Visibility (40)](#ai-search-visibility)
 - [All-in-One SEO Suites (33)](#all-in-one-seo-suites)
 - [Backlinks & Link Building (29)](#backlinks--link-building)
 - [Content Optimization (36)](#content-optimization)
@@ -14,7 +14,7 @@ A curated directory of SEO software: all-in-one suites, rank trackers, keyword r
 - [Rank Tracking (22)](#rank-tracking)
 - [SEO Plugins & Extensions (45)](#seo-plugins--extensions)
 - [SEO Reporting & Dashboards (36)](#seo-reporting--dashboards)
-- [Technical SEO & Site Audits (50)](#technical-seo--site-audits)
+- [Technical SEO & Site Audits (51)](#technical-seo--site-audits)
 
 
 ## AI Search Visibility
@@ -44,6 +44,7 @@ A curated directory of SEO software: all-in-one suites, rank trackers, keyword r
 - [LLMrefs](https://llmrefs.com/) - Keyword-based tracker of how often a brand is referenced in answers from AI search engines. ([Read more](/details/llmrefs.md)) `Freemium` `AI-Powered`
 - [llms-txt-hub](https://github.com/thedaviddias/llms-txt-hub) - Community directory of websites that publish llms.txt files, with tools for creating them. ([Read more](/details/llms-txt-hub.md)) `Open Source`
 - [Nightwatch AI Tracking](https://nightwatch.io/ai-tracking/) - Nightwatch feature that tracks how a site appears in AI search responses next to classic rankings. ([Read more](/details/nightwatch-ai-tracking.md)) `Paid` `AI-Powered`
+- [NitroSERP](https://www.nitroserp.com/) - 53+ free browser-based technical SEO, AI search visibility (GEO), SERP pixel simulation, JSON-LD schema, llms.txt, and Next.js metadata tools with no signup required. ([Read more](/details/nitroserp.md)) `Free Plan` `Schema` `Search Console` `Site Audit` `Privacy`
 - [Peec AI](https://peec.ai/) - AI search analytics tool that tracks brand visibility, sentiment and sources in answers from large language models. ([Read more](/details/peec-ai.md)) `Paid` `AI-Powered`
 - [Profound](https://www.tryprofound.com/) - AI marketing platform that shows what customers ask AI assistants, deploys agents to act on it and measures the results in a shared workbench. ([Read more](/details/profound.md)) `Enterprise` `AI-Powered`
 - [Prompt Monitor](https://www.promptmonitor.io/) - Monitors brand mentions and citations across AI chat engines for a set of tracked prompts. ([Read more](/details/prompt-monitor.md)) `Paid` `AI-Powered`
@@ -399,6 +400,7 @@ A curated directory of SEO software: all-in-one suites, rank trackers, keyword r
 - [Oncrawl](https://www.oncrawl.com/) - Technical SEO platform that combines crawl data with log files and analytics to show how search bots treat a site. ([Read more](/details/oncrawl.md)) `Paid` `Enterprise`
 - [Pingdom](https://www.pingdom.com/) - Website monitoring service with uptime checks and page speed tests from several locations. ([Read more](/details/pingdom.md)) `Paid` `Monitoring`
 - [Prerender.io](https://prerender.io/) - Prerendering service that serves rendered HTML of JavaScript sites to crawlers so pages can be indexed. ([Read more](/details/prerender-io.md)) `Paid`
+- [Redirect Desk](https://kit.chcbz.net/redirect-desk/) - Free browser check for a Shopify redirect CSV before import. It flags loops, chains and conflicting destinations without visiting the live site, and the file stays in the browser. ([Read more](/details/redirect-desk.md)) `Free Plan` `Shopify` `E-commerce`
 - [Request Metrics](https://requestmetrics.com/) - Real-user monitoring service that reports Core Web Vitals and their effect on search performance. ([Read more](/details/request-metrics.md)) `Freemium` `Page Speed`
 - [Ryte](https://en.ryte.com/) - Website quality platform that crawls a site and reports technical and content issues with recommended fixes. ([Read more](/details/ryte.md)) `Paid` `Site Audit`
 - [Schema App](https://www.schemaapp.com/) - Structured data platform that creates, deploys and manages schema markup and a content knowledge graph for sites. ([Read more](/details/schema-app.md)) `Enterprise` `Schema`
