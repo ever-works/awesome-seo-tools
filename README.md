@@ -14,7 +14,7 @@ A curated directory of SEO software: all-in-one suites, rank trackers, keyword r
 - [Rank Tracking (22)](#rank-tracking)
 - [SEO Plugins & Extensions (45)](#seo-plugins--extensions)
 - [SEO Reporting & Dashboards (36)](#seo-reporting--dashboards)
-- [Technical SEO & Site Audits (51)](#technical-seo--site-audits)
+- [Technical SEO & Site Audits (52)](#technical-seo--site-audits)
 
 
 ## AI Search Visibility
@@ -375,6 +375,7 @@ A curated directory of SEO software: all-in-one suites, rank trackers, keyword r
 
 - [Ahrefs Webmaster Tools](https://ahrefs.com/webmaster-tools) - Free Ahrefs tools for verified site owners with a site audit and a view of their backlinks and organic keywords. ([Read more](/details/ahrefs-webmaster-tools.md)) `Free Plan`
 - [Audisto](https://audisto.com/) - German crawler for large sites that analyzes link structure and page quality and offers log file analysis. ([Read more](/details/audisto.md)) `Paid` `Enterprise`
+- [Basklee Product Schema Generator & Checker](https://basklee.com/en/tools/seo-check) - Free checker for a page's title, description, H1, canonical and indexing directives that also validates Product and Offer structured data against Google and Yandex requirements and generates product JSON-LD. A no-sign-up tool from the Basklee ecommerce CMS. ([Read more](/details/basklee-product-schema-generator-checker.md)) `Free Plan` `Schema` `E-commerce`
 - [Beam Us Up](https://beamusup.com/) - Free desktop crawler for Windows, macOS and Linux that reports broken links, redirects, titles and meta data. ([Read more](/details/beam-us-up.md)) `Free Plan` `Desktop`
 - [Bing Webmaster Tools](https://www.bing.com/webmasters/about) - Microsoft's free service for submitting sites, checking indexing and viewing search traffic data for Bing. ([Read more](/details/bing-webmaster-tools.md)) `Free Plan`
 - [Botify](https://www.botify.com/) - Enterprise platform that crawls large sites, analyzes logs and manages how pages are rendered and served to search bots. ([Read more](/details/botify.md)) `Enterprise` `AI-Powered`
