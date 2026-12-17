@@ -4,7 +4,7 @@ A curated directory of SEO software: all-in-one suites, rank trackers, keyword r
 
 ## 📑 Table of Contents
 
-- [AI Search Visibility (40)](#ai-search-visibility)
+- [AI Search Visibility (41)](#ai-search-visibility)
 - [All-in-One SEO Suites (33)](#all-in-one-seo-suites)
 - [Backlinks & Link Building (29)](#backlinks--link-building)
 - [Content Optimization (36)](#content-optimization)
@@ -37,6 +37,7 @@ A curated directory of SEO software: all-in-one suites, rank trackers, keyword r
 - [GEO Optimizer](https://github.com/Auriti-Labs/geo-optimizer-skill) - Open-source skill and toolkit that audits a site for generative engine optimization readiness. ([Read more](/details/geo-optimizer.md)) `Open Source`
 - [GetCito](https://github.com/ai-search-guru/getcito-worlds-first-open-source-aio-aeo-or-geo-tool) - Open-source tool for tracking visibility in AI overviews and answer engines. ([Read more](/details/getcito.md)) `Open Source` `Self-Hosted`
 - [Goodie](https://higoodie.com/) - AI visibility platform that tracks brand mentions in AI search and helps create content to improve them. ([Read more](/details/goodie.md)) `Paid` `AI-Powered`
+- [Google AI Overview API](https://alphaosint.com/mcp/google-ai-overview/) - Returns the AI Overview Google shows for a query as JSON, with the sources it cites, so you can track whether your pages get cited. Runs on Apify over REST or a remote MCP server. It is an unofficial API, not a Google product. ([Read more](/details/google-ai-overview-api.md)) `API` `AI-Powered` `Google` `Monitoring` `Paid`
 - [Hall](https://usehall.com/) - AI brand visibility product that is now part of Tracksuit, which combines it with human brand tracking. ([Read more](/details/hall.md)) `Freemium` `AI-Powered`
 - [Knowatoa](https://knowatoa.com/) - AI search visibility tool that checks if a brand is mentioned by AI systems and audits whether crawlers can reach a site. ([Read more](/details/knowatoa.md)) `Freemium` `AI-Powered`
 - [Known Agents](https://knownagents.com/) - Service (formerly Dark Visitors) that tracks AI crawlers and agents visiting a website and maintains a robots.txt list of known bots. ([Read more](/details/known-agents.md)) `Freemium` `AI-Powered`
