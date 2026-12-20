@@ -14,7 +14,7 @@ A curated directory of SEO software: all-in-one suites, rank trackers, keyword r
 - [Rank Tracking (22)](#rank-tracking)
 - [SEO Plugins & Extensions (45)](#seo-plugins--extensions)
 - [SEO Reporting & Dashboards (36)](#seo-reporting--dashboards)
-- [Technical SEO & Site Audits (52)](#technical-seo--site-audits)
+- [Technical SEO & Site Audits (53)](#technical-seo--site-audits)
 
 
 ## AI Search Visibility
@@ -417,6 +417,7 @@ A curated directory of SEO software: all-in-one suites, rank trackers, keyword r
 - [SiteGuru](https://www.siteguru.co/) - Website audit service that crawls a site weekly and lists prioritized SEO tasks, with Google Search Console data. ([Read more](/details/siteguru.md)) `Paid` `Small Business`
 - [Siteliner](https://www.siteliner.com/) - Scans a site for duplicate content, broken links and internal link structure, with a free limit per month. ([Read more](/details/siteliner.md)) `Freemium`
 - [SpeedCurve](https://www.speedcurve.com/) - Performance monitoring that tracks Core Web Vitals, synthetic tests and real user data for teams. ([Read more](/details/speedcurve.md)) `Paid` `Page Speed`
+- [SpokesX Video SEO Schema & Sitemap Generator](https://www.spokesx.com/tools/video-seo-schema-generator) - Free browser generator and validator for Google Watch-Page VideoObject JSON-LD, Clip and SeekToAction Key Moments, and <video:video> Sitemap XML with ISO 8601 uploadDate timezone checks and local downloads. A no-sign-up tool from the SpokesX video workspace. ([Read more](/details/spokesx-video-seo-schema-generator.md)) `Free Plan` `Schema` `Indexing` `Google` `Search Console` `Privacy`
 - [Treo](https://treo.sh/) - Site speed tool that combines Chrome user experience data with lab tests for monitoring. ([Read more](/details/treo.md)) `Paid` `Page Speed`
 - [Visual SEO Studio](https://visual-seo.com/) - Desktop crawler for Mac and Windows that audits a site's SEO for agencies, freelancers and in-house teams, with free, trial and paid versions. ([Read more](/details/visual-seo-studio.md)) `Freemium` `Desktop`
 - [W3C Markup Validation Service](https://validator.w3.org/) - Free service from the W3C that checks the markup of web documents for standards errors. ([Read more](/details/w3c-markup-validation-service.md)) `Free Plan`
