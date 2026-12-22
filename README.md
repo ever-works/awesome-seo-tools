@@ -5,7 +5,7 @@ A curated directory of SEO software: all-in-one suites, rank trackers, keyword r
 ## 📑 Table of Contents
 
 - [AI Search Visibility (41)](#ai-search-visibility)
-- [All-in-One SEO Suites (33)](#all-in-one-seo-suites)
+- [All-in-One SEO Suites (34)](#all-in-one-seo-suites)
 - [Backlinks & Link Building (29)](#backlinks--link-building)
 - [Content Optimization (36)](#content-optimization)
 - [Keyword Research (32)](#keyword-research)
@@ -85,6 +85,7 @@ A curated directory of SEO software: all-in-one suites, rank trackers, keyword r
 - [seoClarity](https://www.seoclarity.net/) - Enterprise SEO platform for large sites covering rank tracking, site audits, content tools and analytics, including AI search reporting. ([Read more](/details/seoclarity.md)) `Enterprise` `AI-Powered`
 - [SEOcrawl](https://seocrawl.ai/) - SEO and GEO platform that tracks brand mentions in answers from Google AI Overviews, Gemini, Claude, Perplexity and ChatGPT. Its data can also be queried from inside ChatGPT or Claude. ([Read more](/details/seocrawl.md)) `Paid`
 - [SEOmator](https://seomator.com/) - SEO tool that tracks keywords and prompts for AI search, proposes a playbook and runs an agent that carries out the tasks a user approves. Aimed at B2B SaaS companies. ([Read more](/details/seomator.md)) `Paid` `Site Audit`
+- [Seonix](https://seonix.ai/) - SEO autopilot for site owners without an SEO team: site audit with a fix plan, keyword research, articles in 50+ languages, scheduled publishing to WordPress, Shopify, Webflow, Ghost and Wix, and a weekly check of brand mentions in ChatGPT and Gemini. ([Read more](/details/seonix.md)) `AI-Powered` `Freemium` `Site Audit` `Search Console` `WordPress` `Shopify` `Small Business`
 - [SEOptimer](https://www.seoptimer.com/) - Website audit tool that scores a page's SEO health and produces white-label PDF reports, popular with agencies for lead generation. ([Read more](/details/seoptimer.md)) `Paid` `Agency`
 - [Serpstat](https://serpstat.com/) - All-in-one tool with keyword research, competitor analysis, rank tracking, backlink data and a site audit module. ([Read more](/details/serpstat.md)) `Paid` `API`
 - [Similarweb](https://www.similarweb.com/) - Digital market intelligence platform that estimates website traffic, audience and keyword sources, with an SEO module for organic and paid search. ([Read more](/details/similarweb.md)) `Paid` `Enterprise`
