@@ -13,7 +13,7 @@ A curated directory of SEO software: all-in-one suites, rank trackers, keyword r
 - [Open-Source SEO Tools (22)](#open-source-seo-tools)
 - [Rank Tracking (22)](#rank-tracking)
 - [SEO Plugins & Extensions (45)](#seo-plugins--extensions)
-- [SEO Reporting & Dashboards (36)](#seo-reporting--dashboards)
+- [SEO Reporting & Dashboards (37)](#seo-reporting--dashboards)
 - [Technical SEO & Site Audits (53)](#technical-seo--site-audits)
 
 
@@ -343,6 +343,7 @@ A curated directory of SEO software: all-in-one suites, rank trackers, keyword r
 - [Fathom Analytics](https://usefathom.com/) - Privacy-focused website analytics that shows traffic and referrers without cookies. ([Read more](/details/fathom-analytics.md)) `Paid` `Privacy`
 - [GoAccess](https://goaccess.io/) - Real-time web log analyzer that runs in a terminal or browser and reports on visitors, bots and status codes. ([Read more](/details/goaccess.md)) `Open Source` `Log Analysis`
 - [Google Analytics](https://marketingplatform.google.com/about/analytics/) - Google's web analytics service that reports traffic sources, behavior and conversions, widely used to measure organic search results. ([Read more](/details/google-analytics.md)) `Free Plan` `Google`
+- [GSC PAP](https://gscpap.com/) - Hosted MCP server that lets Claude, ChatGPT and Cursor read your Search Console, GA4 and Bing data. ([Read more](/details/gsc-pap.md)) `Free Plan` `Search Console`
 - [GSC Wizard](https://www.gscwizard.com/) - Tool that analyzes Search Console data to find ranking opportunities and declines. ([Read more](/details/gsc-wizard.md)) `Paid` `Search Console`
 - [Improvado](https://improvado.io/) - Marketing data pipeline that unifies metrics from many platforms for reporting and analysis. ([Read more](/details/improvado.md)) `Enterprise`
 - [Klipfolio](https://www.klipfolio.com/) - Dashboard tool that connects to many data sources, including search data, for live business metrics. ([Read more](/details/klipfolio.md)) `Paid` `Dashboards`
