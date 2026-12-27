@@ -14,7 +14,7 @@ A curated directory of SEO software: all-in-one suites, rank trackers, keyword r
 - [Rank Tracking (22)](#rank-tracking)
 - [SEO Plugins & Extensions (45)](#seo-plugins--extensions)
 - [SEO Reporting & Dashboards (37)](#seo-reporting--dashboards)
-- [Technical SEO & Site Audits (53)](#technical-seo--site-audits)
+- [Technical SEO & Site Audits (55)](#technical-seo--site-audits)
 
 
 ## AI Search Visibility
@@ -375,6 +375,7 @@ A curated directory of SEO software: all-in-one suites, rank trackers, keyword r
 
 ## Technical SEO & Site Audits
 
+- [AgencyX Website SEO Checker](https://agencyx.dev/tools/website-seo-checker) - Free page checker that scores a URL out of 100 across 31 on-page and technical checks and gives a report link to share. No signup. ([Read more](/details/agencyx-website-seo-checker.md)) `Site Audit`
 - [Ahrefs Webmaster Tools](https://ahrefs.com/webmaster-tools) - Free Ahrefs tools for verified site owners with a site audit and a view of their backlinks and organic keywords. ([Read more](/details/ahrefs-webmaster-tools.md)) `Free Plan`
 - [Audisto](https://audisto.com/) - German crawler for large sites that analyzes link structure and page quality and offers log file analysis. ([Read more](/details/audisto.md)) `Paid` `Enterprise`
 - [Basklee Product Schema Generator & Checker](https://basklee.com/en/tools/seo-check) - Free checker for a page's title, description, H1, canonical and indexing directives that also validates Product and Offer structured data against Google and Yandex requirements and generates product JSON-LD. A no-sign-up tool from the Basklee ecommerce CMS. ([Read more](/details/basklee-product-schema-generator-checker.md)) `Free Plan` `Schema` `E-commerce`
@@ -394,6 +395,7 @@ A curated directory of SEO software: all-in-one suites, rank trackers, keyword r
 - [GTmetrix](https://gtmetrix.com/) - Page speed testing service built on Lighthouse that includes waterfall charts, test locations and monitoring. ([Read more](/details/gtmetrix.md)) `Freemium` `Page Speed`
 - [Hreflang Tags Generator](https://www.aleydasolis.com/en/search-engine-optimization/hreflang-tags-generator/) - Free web tool by Aleyda Solis that builds hreflang tags for multilingual and multi-region sites. ([Read more](/details/hreflang-tags-generator.md)) `Free Plan`
 - [httpstatus.io](https://httpstatus.io/) - Free bulk checker that shows HTTP status codes and redirect chains for a list of URLs. ([Read more](/details/httpstatus-io.md)) `Free Plan`
+- [Indexa](https://indexa.richexplorer.com/) - Mac and Windows menu-bar app that checks your sitemap daily and submits new and changed URLs to Bing, Yandex, Naver, Seznam and Yep through IndexNow, plus eligible job and livestream pages to the Google Indexing API, using your own Google Cloud project and IndexNow key. Submission does not guarantee indexing. Pay once ($19 launch price, regular $49). ([Read more](/details/indexa.md)) `Paid` `Desktop` `Indexing` `Google`
 - [Indexing Insight](https://indexinginsight.com/) - Monitors which pages are indexed by Google and explains why URLs fall out, using the URL Inspection API. ([Read more](/details/indexing-insight.md)) `Paid` `Indexing`
 - [Integrity](https://peacockmedia.software/mac/integrity/) - Mac link checker that crawls a site to find broken links and, in its paid version, reports SEO and spelling problems. ([Read more](/details/integrity.md)) `Free Plan` `Desktop`
 - [JetOctopus](https://jetoctopus.com/) - Cloud crawler and log analyzer built for large sites, with a one-time pricing option and dashboards for crawl budget. ([Read more](/details/jetoctopus.md)) `Paid` `Log Analysis`
