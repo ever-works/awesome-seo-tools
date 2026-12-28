@@ -4,17 +4,17 @@ A curated directory of SEO software: all-in-one suites, rank trackers, keyword r
 
 ## 📑 Table of Contents
 
-- [AI Search Visibility (41)](#ai-search-visibility)
+- [AI Search Visibility (42)](#ai-search-visibility)
 - [All-in-One SEO Suites (34)](#all-in-one-seo-suites)
 - [Backlinks & Link Building (29)](#backlinks--link-building)
 - [Content Optimization (36)](#content-optimization)
 - [Keyword Research (32)](#keyword-research)
 - [Local SEO (28)](#local-seo)
-- [Open-Source SEO Tools (22)](#open-source-seo-tools)
+- [Open-Source SEO Tools (23)](#open-source-seo-tools)
 - [Rank Tracking (22)](#rank-tracking)
 - [SEO Plugins & Extensions (45)](#seo-plugins--extensions)
 - [SEO Reporting & Dashboards (37)](#seo-reporting--dashboards)
-- [Technical SEO & Site Audits (55)](#technical-seo--site-audits)
+- [Technical SEO & Site Audits (56)](#technical-seo--site-audits)
 
 
 ## AI Search Visibility
@@ -54,6 +54,7 @@ A curated directory of SEO software: all-in-one suites, rank trackers, keyword r
 - [Rankscale](https://rankscale.ai/) - Tracks brand visibility, citations and sentiment in AI search engines and suggests optimizations. ([Read more](/details/rankscale.md)) `Paid` `AI-Powered`
 - [Scrunch AI](https://scrunch.com/) - Platform that watches how a brand appears in AI search, analyzes and optimizes a website, and serves content straight to AI agents. ([Read more](/details/scrunch-ai.md)) `Enterprise` `AI-Powered`
 - [Semrush AI Toolkit](https://www.semrush.com/ai-seo/) - Semrush feature set that tracks brand visibility and sentiment across AI search platforms. ([Read more](/details/semrush-ai-toolkit.md)) `Paid` `AI-Powered`
+- [Staila AI Visibility Checker](https://staila.app/ai-visibility-checker) - Free check that asks ChatGPT, Gemini and Claude five buyer questions and shows whether they name a brand and who they name instead. ([Read more](/details/staila-ai-visibility-checker.md)) `Free Plan` `AI-Powered`
 - [Superlines](https://www.superlines.io/) - Platform that tracks brand visibility across AI search engines and reports on citations and share of voice. ([Read more](/details/superlines.md)) `Paid` `AI-Powered`
 - [Surfer AI Tracker](https://surfer.ai/ai-tracker/) - Surfer's tracker for measuring how often a site is mentioned in AI search answers. ([Read more](/details/surfer-ai-tracker.md)) `Paid` `AI-Powered`
 - [Trakkr](https://trakkr.ai/) - Tracks how a brand appears in answers from AI assistants and shows which pages get cited. ([Read more](/details/trakkr.md)) `Paid` `AI-Powered`
@@ -258,6 +259,7 @@ A curated directory of SEO software: all-in-one suites, rank trackers, keyword r
 - [SEOnaut](https://seonaut.org/) - Open-source SEO auditing tool that crawls a site and reports issues such as broken links, duplicate titles and missing tags. ([Read more](/details/seonaut.md)) `Open Source` `Crawler`
 - [sitespeed.io](https://www.sitespeed.io/) - Open-source toolset for measuring web performance with real browsers and monitoring results over time. ([Read more](/details/sitespeed-io.md)) `Open Source` `Page Speed`
 - [Unlighthouse](https://unlighthouse.dev/) - Scans a whole website with Lighthouse and shows scores for every page in one report. ([Read more](/details/unlighthouse.md)) `Open Source` `Page Speed`
+- [vibe-launch-audit](https://github.com/yfdcbigb/vibe-launch-audit) - Free, open-source 12-point pre-launch audit CLI and AI agent skill for vibe-coded sites: indexing, social cards, sitemap, favicon, viewport, JSON-LD and leaked secrets. ([Read more](/details/vibe-launch-audit.md)) `Open Source` `CLI` `Python` `Site Audit`
 - [Webhint](https://webhint.io/) - Open-source linting tool that checks sites for accessibility, performance and best-practice problems. ([Read more](/details/webhint.md)) `Open Source`
 
 ## Rank Tracking
@@ -378,6 +380,7 @@ A curated directory of SEO software: all-in-one suites, rank trackers, keyword r
 - [AgencyX Website SEO Checker](https://agencyx.dev/tools/website-seo-checker) - Free page checker that scores a URL out of 100 across 31 on-page and technical checks and gives a report link to share. No signup. ([Read more](/details/agencyx-website-seo-checker.md)) `Site Audit`
 - [Ahrefs Webmaster Tools](https://ahrefs.com/webmaster-tools) - Free Ahrefs tools for verified site owners with a site audit and a view of their backlinks and organic keywords. ([Read more](/details/ahrefs-webmaster-tools.md)) `Free Plan`
 - [Audisto](https://audisto.com/) - German crawler for large sites that analyzes link structure and page quality and offers log file analysis. ([Read more](/details/audisto.md)) `Paid` `Enterprise`
+- [Audra](https://audra.richexplorer.com/) - Mac and Windows desktop app that crawls a site in your own Chrome and scores every page across six layers: AI search readiness (AI crawler access in robots.txt, llms.txt, FAQ/Article/Organization schema, answer-first content, freshness), HTML SEO, accessibility (axe-core), performance (Lighthouse, Core Web Vitals), best practices and links. Exports an HTML or PDF report saved locally. It checks technical readiness only and does not track live AI mentions or rankings. Pay once ($19 launch price, regular $49). ([Read more](/details/audra.md)) `Paid` `Desktop` `Site Audit` `Crawler` `Schema` `Page Speed`
 - [Basklee Product Schema Generator & Checker](https://basklee.com/en/tools/seo-check) - Free checker for a page's title, description, H1, canonical and indexing directives that also validates Product and Offer structured data against Google and Yandex requirements and generates product JSON-LD. A no-sign-up tool from the Basklee ecommerce CMS. ([Read more](/details/basklee-product-schema-generator-checker.md)) `Free Plan` `Schema` `E-commerce`
 - [Beam Us Up](https://beamusup.com/) - Free desktop crawler for Windows, macOS and Linux that reports broken links, redirects, titles and meta data. ([Read more](/details/beam-us-up.md)) `Free Plan` `Desktop`
 - [Bing Webmaster Tools](https://www.bing.com/webmasters/about) - Microsoft's free service for submitting sites, checking indexing and viewing search traffic data for Bing. ([Read more](/details/bing-webmaster-tools.md)) `Free Plan`
