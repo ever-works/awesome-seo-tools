@@ -4,7 +4,7 @@ A curated directory of SEO software: all-in-one suites, rank trackers, keyword r
 
 ## 📑 Table of Contents
 
-- [AI Search Visibility (42)](#ai-search-visibility)
+- [AI Search Visibility (43)](#ai-search-visibility)
 - [All-in-One SEO Suites (34)](#all-in-one-seo-suites)
 - [Backlinks & Link Building (29)](#backlinks--link-building)
 - [Content Optimization (36)](#content-optimization)
@@ -14,12 +14,13 @@ A curated directory of SEO software: all-in-one suites, rank trackers, keyword r
 - [Rank Tracking (22)](#rank-tracking)
 - [SEO Plugins & Extensions (45)](#seo-plugins--extensions)
 - [SEO Reporting & Dashboards (37)](#seo-reporting--dashboards)
-- [Technical SEO & Site Audits (56)](#technical-seo--site-audits)
+- [Technical SEO & Site Audits (57)](#technical-seo--site-audits)
 
 
 ## AI Search Visibility
 
 - [Ahrefs Brand Radar](https://ahrefs.com/brand-radar) - Ahrefs tool that tracks brand mentions and share of voice across AI answers and search. ([Read more](/details/ahrefs-brand-radar.md)) `Paid` `AI-Powered`
+- [AI Visibility Checker](https://sangda.github.io/ai-visibility-checker/) - Free browser-only checker: paste a robots.txt and see whether 10 AI search and training crawlers are allowed, blocked or have no rule, plus a fixed robots.txt and an llms.txt template. ([Read more](/details/ai-visibility-checker.md)) `Free Plan` `Open Source` `Privacy` `Self-Hosted`
 - [AirOps](https://www.airops.com/) - Content engineering platform that builds workflows for content and tracks brand presence in AI search. ([Read more](/details/airops.md)) `Paid` `AI-Powered`
 - [Am I On AI](https://www.amionai.com/) - Checks whether a brand shows up in answers from AI chatbots for chosen queries. ([Read more](/details/am-i-on-ai.md)) `Paid` `AI-Powered`
 - [AthenaHQ](https://www.athenahq.ai/) - Generative engine optimization platform that measures how often brands appear in AI answers and recommends content changes. ([Read more](/details/athenahq.md)) `Paid` `AI-Powered`
@@ -412,6 +413,7 @@ A curated directory of SEO software: all-in-one suites, rank trackers, keyword r
 - [Redirect Desk](https://kit.chcbz.net/redirect-desk/) - Free browser check for a Shopify redirect CSV before import. It flags loops, chains and conflicting destinations without visiting the live site, and the file stays in the browser. ([Read more](/details/redirect-desk.md)) `Free Plan` `Shopify` `E-commerce`
 - [Request Metrics](https://requestmetrics.com/) - Real-user monitoring service that reports Core Web Vitals and their effect on search performance. ([Read more](/details/request-metrics.md)) `Freemium` `Page Speed`
 - [Ryte](https://en.ryte.com/) - Website quality platform that crawls a site and reports technical and content issues with recommended fixes. ([Read more](/details/ryte.md)) `Paid` `Site Audit`
+- [ScanSearch](https://scansearch.net/en/) - Free network and website check tools with a reference of ports, services and common exposures. HTTP status and redirect chain, response and security headers, tech stack, DNS, WHOIS and SSL checks run per request with no account; CIDR, JWT and CVSS calculators run in the browser. ([Read more](/details/scansearch.md)) `Free Plan` `Privacy`
 - [Schema App](https://www.schemaapp.com/) - Structured data platform that creates, deploys and manages schema markup and a content knowledge graph for sites. ([Read more](/details/schema-app.md)) `Enterprise` `Schema`
 - [Schema Markup Generator](https://technicalseo.com/tools/schema-markup-generator/) - Free generator for JSON-LD structured data from the technicalseo.com tool set. ([Read more](/details/schema-markup-generator.md)) `Free Plan` `Schema`
 - [Schema Markup Validator](https://validator.schema.org/) - Official validator from Schema.org that checks structured data in JSON-LD, Microdata and RDFa. ([Read more](/details/schema-markup-validator.md)) `Free Plan` `Schema`
